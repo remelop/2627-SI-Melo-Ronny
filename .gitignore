@@ -1,0 +1,6 @@
+﻿graphify-out/cache/
+__pycache__/
+*.pyc
+.venv/
+Thumbs.db
+Desktop.ini
