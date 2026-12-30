@@ -1,0 +1,44 @@
+{
+  "README.md": {
+    "mtime": 1798661410.7168703,
+    "seen": 1798662182.5680416,
+    "ast_hash": "dbb360369c694657737bf0bc7ddd93cb",
+    "semantic_hash": ""
+  },
+  "entregas/README.md": {
+    "mtime": 1798661421.5533924,
+    "seen": 1798662182.5680473,
+    "ast_hash": "a6b2734ab7f8f313098549a7aeff7fb1",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
+    "mtime": 1798661420.968966,
+    "seen": 1798662182.56805,
+    "ast_hash": "365191f30c77b496ea19f86ea8d1bdce",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-02-seguridad-web/README.md": {
+    "mtime": 1798661420.9741907,
+    "seen": 1798662182.5680635,
+    "ast_hash": "f1c38e731e17258ac098ec99f16f7b0c",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-03-seguridad-bases-datos/README.md": {
+    "mtime": 1798661420.9813595,
+    "seen": 1798662182.5680645,
+    "ast_hash": "c2dd8d54797de0a4ac2c2036814bb87b",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-04-redes-y-propuesta-final/README.md": {
+    "mtime": 1798661420.987365,
+    "seen": 1798662182.5680652,
+    "ast_hash": "815188d1162993507996ed24175752e2",
+    "semantic_hash": ""
+  },
+  "guia/Guia_Practicas_01_Seguridad_Informatica.pdf": {
+    "mtime": 1789580502.4991486,
+    "seen": 1798662182.5680668,
+    "ast_hash": "b710f44e9bd8fe6528228b48f3eff216",
+    "semantic_hash": ""
+  }
+}
